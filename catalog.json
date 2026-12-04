@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 344,
-  "updatedAt": "2026-11-16T21:11:47.720843Z",
+  "catalogVersion": 345,
+  "updatedAt": "2026-12-04T14:27:03.376246Z",
   "title": "Dars-e-Nizami Library",
   "organization": {
     "name": "Dars-e-Nizami Library"
@@ -14548,7 +14548,7 @@
     {
       "id": "item-mw2az1x3268",
       "type": "book",
-      "titleUr": "حاشیہ صاوی عربی شرح جلالین ملون",
+      "titleUr": "حاشیہ صاوی شرح جلالین عربی ملون",
       "titleEn": "",
       "authorUr": "",
       "authorEn": "",
