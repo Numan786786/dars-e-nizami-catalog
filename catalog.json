@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 345,
-  "updatedAt": "2026-12-04T14:27:03.376246Z",
+  "catalogVersion": 346,
+  "updatedAt": "2026-12-06T06:16:00.255408Z",
   "title": "Dars-e-Nizami Library",
   "organization": {
     "name": "Dars-e-Nizami Library"
@@ -960,9 +960,9 @@
       "description": "",
       "categoryId": "MuftCoursei",
       "language": "ur",
-      "pdfUrl": "https://archive.org/details/0975-pdf-i",
+      "pdfUrl": "https://archive.org/download/0975-pdf-i/0975%20%D9%83%D8%AA%D8%A7%D8%A8%20%20%20%20pdf%20%20%D8%B4%D8%B1%D8%AD%20%D8%B9%D9%82%D9%88%D8%AF%20%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%81%D8%AA%D9%8A%20%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%89i.pdf",
       "coverUrl": "",
-      "fileSizeBytes": null,
+      "fileSizeBytes": 1733548,
       "tags": [],
       "sortOrder": 0,
       "isActive": true,
