@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 348,
-  "updatedAt": "2026-12-08T13:54:51.185632Z",
+  "catalogVersion": 350,
+  "updatedAt": "2026-12-08T13:57:07.900177Z",
   "title": "Dars-e-Nizami Library",
   "organization": {
     "name": "Dars-e-Nizami Library"
@@ -39655,7 +39655,7 @@
       "categoryId": "hadith",
       "language": "ur",
       "pdfUrl": "https://www.tanzeemulmadaris.com/Contents/NisabNew/%D8%B1%D8%AF%D8%A7%D9%84%D8%B1%D9%81%D8%B6%DB%81.pdf",
-      "coverUrl": "",
+      "coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcy8pR9DMU0vqiHVEqSvQKfCM-DPxEEfC4CPmBk3beNH1yqZrSs2T9oHY&s=10",
       "fileSizeBytes": 7039107,
       "tags": [],
       "sortOrder": 0,
