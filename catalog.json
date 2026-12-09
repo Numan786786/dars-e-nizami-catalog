@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 351,
-  "updatedAt": "2026-12-09T15:36:18.399238Z",
+  "catalogVersion": 352,
+  "updatedAt": "2026-12-09T15:39:22.994098Z",
   "title": "Dars-e-Nizami Library",
   "organization": {
     "name": "Dars-e-Nizami Library"
@@ -39680,7 +39680,26 @@
       "sortOrder": 0,
       "isActive": true,
       "isFeatured": false,
-      "audience": "all"
+      "audience": "boys"
+    },
+    {
+      "id": "item-mxgalo1y1",
+      "type": "book",
+      "titleUr": "شرح مأۃ عامل اردو",
+      "titleEn": "",
+      "authorUr": "مفتی محمد امین نقشبندی",
+      "authorEn": "",
+      "description": "",
+      "categoryId": "hadith",
+      "language": "ur",
+      "pdfUrl": "https://drive.google.com/file/d/1dg-Q0EhkRlKA2O913K94AJmx-BojoIjz/view?usp=drivesdk",
+      "coverUrl": "https://drive.google.com/file/d/1wcvjQZxGgiiopI2-2SqsKqgBd8nop-Im/view?usp=drivesdk",
+      "fileSizeBytes": 8864400,
+      "tags": [],
+      "sortOrder": 0,
+      "isActive": true,
+      "isFeatured": false,
+      "audience": "girls"
     }
   ],
   "isDemo": false
