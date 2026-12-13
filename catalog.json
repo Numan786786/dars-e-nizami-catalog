@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 352,
-  "updatedAt": "2026-12-09T15:39:22.994098Z",
+  "catalogVersion": 353,
+  "updatedAt": "2026-12-13T08:32:44.142778Z",
   "title": "Dars-e-Nizami Library",
   "organization": {
     "name": "Dars-e-Nizami Library"
@@ -38148,25 +38148,6 @@
       "pdfUrl": "",
       "coverUrl": "https://darmakkah.co.uk/wp-content/uploads/2026/04/4448fe92-cdbd-4226-a242-36726b76d474-707x1000-0jYyksH91rC68jIZ4oXZdVrEAGyFImDNkbxwDZ0R.webp",
       "fileSizeBytes": null,
-      "tags": [],
-      "sortOrder": 0,
-      "isActive": true,
-      "isFeatured": false,
-      "audience": "boys"
-    },
-    {
-      "id": "item-mwbnajkk0",
-      "type": "summary",
-      "titleUr": "نوٹس المعتقد المنقد",
-      "titleEn": "",
-      "authorUr": "",
-      "authorEn": "",
-      "description": "",
-      "categoryId": "MuftCoursei",
-      "language": "ur",
-      "pdfUrl": "https://drive.google.com/file/d/1XEE6J2qpihsGZ2FAbbbVq4zKK1dW6tZz/view?usp=drivesdk",
-      "coverUrl": "",
-      "fileSizeBytes": 13461594,
       "tags": [],
       "sortOrder": 0,
       "isActive": true,
